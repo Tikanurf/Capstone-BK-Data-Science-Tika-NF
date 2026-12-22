@@ -38,6 +38,7 @@ Proyek ini membangun 9 model dari kombinasi 3 jenis model (Logistic Regression, 
 | File | Fungsi |
 |---|---|
 | `streamlit_app.py` | Aplikasi Streamlit |
+| `.streamlit/config.toml` | Tema warna aplikasi |
 | `model_retur.joblib` | Pipeline preprocessing dan model terbaik |
 | `cleaning.py` | Fungsi pembersihan data |
 | `metadata.json` | Daftar fitur untuk form aplikasi |
